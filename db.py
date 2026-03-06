@@ -1,7 +1,7 @@
 import psycopg2
 
 conn=psycopg2.connect{
-    database="Shop",
+    database:="shop",
     user="priyanshu",
     password="password123",
     host="localhost",
